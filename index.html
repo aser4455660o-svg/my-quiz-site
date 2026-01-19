@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع كويزات الكوينز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="score-board">💰 رصيدك: <span id="points">0</span> كوينز</div>
+    </header>
+
+    <main id="app">
+        <h1>اختبار الشخصية الأسطوري</h1>
+        <div id="quiz-container">
+            </div>
+        <button id="claim-btn" style="display:none;" onclick="collectPoints()">استلم 10 كوينز</button>
+    </main>
+
+    <nav class="bottom-nav">
+        <button onclick="showPage('quiz')">الاختبارات</button>
+        <button onclick="showPage('store')">المتجر</button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
